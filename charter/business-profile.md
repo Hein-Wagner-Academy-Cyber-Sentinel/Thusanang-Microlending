@@ -1,74 +1,29 @@
-# \# Thusanang Microlending: Business Profile and POPIA Exposure
+# Thusanang Microlending — Business Profile
 
-# 
+## Sector and business
 
-# \## Business Overview
+Thusanang Microlending is a South African microlender digitising loan origination while expanding into additional provinces. It provides consumer credit to individuals. Its immediate business change is to make application intake and processing more consistent as it serves customers across a wider geographic area.
 
-# Thusanang Microlending is a South African micro-lending institution providing small-scale loans to individuals and small businesses. To scale operations sustainably and reduce processing overhead, Thusanang is digitizing its legacy paper-based loan origination workflows and expanding its digital branch operations into multiple provinces across South Africa.
+Customers may apply through digital channels or receive assistance from staff. The business must maintain one accurate, traceable application record as an application moves through intake and assessment.
 
-# 
+## Data sensitivity
 
-# \## Business Objectives
+Loan origination and assessment involve personal and financial information, which may include:
 
-# \* \*\*Digitize Loan Origination:\*\* Modernize applicant intake, document verification, credit checks, and disbursement workflows into a centralized, code-defined cloud infrastructure.
+- Customer identity and contact details.
+- Employment and income information.
+- Bank statements, expenditure and existing financial obligations.
+- Supporting application documents and credit information.
+- Affordability assessment records, application outcomes and information needed for regulatory reporting.
 
-# \* \*\*Support Provincial Expansion:\*\* Deploy standardized, branch-agnostic operational platforms allowing distributed loan officers across new provinces to access systems securely.
+This information is sensitive because unauthorised access, disclosure, alteration or loss could expose customers to identity theft, fraud, financial harm or unfair credit outcomes. It could also undermine the lender's ability to demonstrate proper handling of applications and records.
 
-# \* \*\*Zero Standing Infrastructure Cost:\*\* Operate on a code-defined architecture that avoids unnecessary operational overhead and metered costs.
+## Growth pressure
 
-# \* \*\*Statutory \& Regulatory Adherence:\*\* Maintain full compliance with the National Credit Act (NCA) and the Protection of Personal Information Act (POPIA).
+Thusanang is extending its geographic reach while digitising a process that has depended more heavily on branch-based and paper records. It needs to handle applications consistently across locations and channels, protect customer information, preserve accurate records and meet applicable reporting obligations as operations expand.
 
-# 
+The principal security concern is whether information and application records remain confidential, accurate, available and traceable as more people, locations and service providers become involved.
 
-# \## Sensitive Information Processed
+## POPIA exposure
 
-# Thusanang acts as a \*\*Responsible Party\*\* handling high-risk personal and financial records across the loan lifecycle:
-
-# \* \*\*Identifying Data:\*\* Full legal names, South African National Identity (ID) numbers, residential addresses, and contact numbers.
-
-# \* \*\*Affordability \& Financial Data:\*\* Proof of employment, monthly bank statements, salary slips, repayment histories, and credit bureau scoring reports.
-
-# \* \*\*Operational Telemetry:\*\* Branch loan-officer access logs, administrative audit trails, and transactional records.
-
-# 
-
-# \## POPIA Exposure and Legal Alignment
-
-# Under POPIA (Act 4 of 2013), Thusanang must implement explicit technical and operational safeguards mapped to the 8 Conditions for Lawful Processing:
-
-# \* \*\*Condition 1 (Accountability):\*\* Maintain transparent, version-controlled architecture policies and automated audit trails verifying compliant data handling.
-
-# \* \*\*Condition 2 (Processing Limitation):\*\* Enforce data minimization by collecting only data essential for credit scoring and legal identity verification under explicit user consent.
-
-# \* \*\*Condition 3 (Purpose Specification):\*\* Store financial records strictly for credit vetting; enforce automated data retention and secure destruction lifecycles.
-
-# \* \*\*Condition 4 (Further Processing Limitation):\*\* Prohibit unauthorized reuse or secondary distribution of applicant credit data outside statutory reporting channels.
-
-# \* \*\*Condition 5 (Information Quality):\*\* Ensure stored financial records remain accurate, complete, and uncorrupted to prevent inaccurate affordability decisions.
-
-# \* \*\*Condition 6 (Openness):\*\* Maintain transparent system documentation and clear applicant privacy notices defining how financial records are stored and processed.
-
-# \* \*\*Condition 7 (Security Safeguards):\*\* Implement baseline host hardening, end-to-end encryption (in transit and at rest), strict network isolation, least-privilege role boundaries, and continuous vulnerability scanning.
-
-# \* \*\*Condition 8 (Data Subject Participation):\*\* Implement verified administrative procedures allowing applicants to query, review, and request correction of their personal credit records.
-
-# 
-
-# \## Security Considerations
-
-# As operations expand into other provinces, several critical risks must be controlled:
-
-# \* \*\*Public Data Leakage:\*\* Cloud object storage holding applicant ID documents and bank statements must strictly prohibit public access and enforce explicit, least-privilege access policies.
-
-# \* \*\*Credential Protection:\*\* Application secrets and API keys used for external credit bureau queries must never be embedded in plaintext or committed to version control repositories.
-
-# \* \*\*Distributed Branch Endpoints:\*\* Provincial expansion introduces remote branch risk; endpoint security configurations and least-privilege identity boundaries must prevent session hijacking or unauthorized data exfiltration.
-
-# \* \*\*Incident Notification (Section 22):\*\* A compromised datastore triggers mandatory breach reporting to the Information Regulator and impacted applicants, incurring financial penalties and severe reputational damage.
-
-# 
-
-# \## Conclusion
-
-# To secure the cloud architecture and adhere to the regulatory obligations, a carful balance must be struck and uphold.  
-
+Thusanang processes personal information to receive and assess credit applications and administer lending. Its handling of identity, income, bank and affordability information creates a material privacy and security responsibility. A short exposure note is provided separately in `popia-exposure-note.md`.
