@@ -1,58 +1,15 @@
-POPIA Exposure Assessment: Thusanang Microlending
+# Thusanang Microlending — POPIA Exposure Assessment
 
-Why POPIA Applies
+Thusanang Microlending processes personal information when receiving, assessing and administering consumer loan applications. For these activities, it is assumed to act as the Responsible Party under POPIA because it determines the purposes and means of processing customer information. External organisations processing information on its instructions may act as Operators, while organisations such as credit bureaux may have their own independent responsibilities depending on their processing activities.
 
-Thusanang Microlending processes personal information as part of its lending activities. The digital loan origination platform is expected to collect, store, process, and use information relating to individuals during customer onboarding, affordability assessments, loan applications, and ongoing loan management. As a result, the organisation's activities fall within the scope of the Protection of Personal Information Act (POPIA).
-POPIA requires organisations processing personal information to take appropriate and reasonable measures to protect that information against loss, damage, unauthorised access, and unlawful processing.
-Personal Information Processed
-The platform is expected to process multiple categories of personal information, including:
-Names and contact information
-South African identity numbers
-Residential address information
-Bank statements
-Income and employment information
-Credit and affordability information
-Loan applications and lending records
-This information is required to support lending decisions and associated business operations.
+Information handled during lending may include identity and contact details, employment and income records, bank statements, expenditure, existing financial obligations, credit information, affordability assessments and loan records. Some bank-statement transaction descriptions may incidentally reveal Special Personal Information, such as information concerning health, religious beliefs or trade union membership. Where this occurs, the additional restrictions in sections 26 to 33 of POPIA must be considered; this does not mean that every bank statement contains such information.
 
-Information Requiring the Greatest Protection
+Digitising loan origination and expanding into additional provinces increase the exposure associated with collecting, sharing and accessing these records. Information may pass between customers, branch staff, central personnel and external organisations. Inappropriate document-sharing, excessive employee access, compromised accounts or insecure handling could expose customers to identity theft, financial fraud and loss of privacy. These activities engage POPIA's requirements for accountability, lawful and limited processing, openness and appropriate security safeguards. Sections 19 to 21 require reasonable security measures and address the responsibilities of Operators, including written contractual arrangements for relevant processing relationships.
 
-The following information is considered particularly sensitive because misuse, disclosure, or loss could create the greatest risk for affected individuals:
-South African identity numbers
-Financial information contained in bank statements
-Income and employment information
-Credit-bureau and affordability-assessment information
-Loan applications and lending records
-The combination of personal and financial information increases the potential harm that could result from unauthorised access or disclosure.
-Potential Harm to Data Subjects
+The accuracy and use of financial information are equally important. Incomplete, altered or outdated income, expenditure or credit information could contribute to incorrect affordability assessments and unfair lending outcomes. POPIA's information-quality and data-subject-participation requirements are therefore relevant to maintaining reliable records and allowing individuals to exercise their rights to access and correct personal information. Any further use of information beyond its original collection purpose, including potential analytics, must also be considered against the further-processing limitation in section 15. Retention must be limited as required by section 14, while recognising that retention may be permitted or required by other applicable laws.
 
-If personal information is exposed, altered, lost, or improperly processed, affected individuals may experience:
-Identity theft
-Financial fraud
-Loss of privacy
-Reputational harm
-Incorrect lending decisions based on compromised information
+Thusanang's reliance on external services introduces additional exposure. Information shared with service providers and other recipients must have an appropriate lawful basis, with responsibilities determined by their actual roles. Where an Operator processes information on Thusanang's behalf, sections 20 and 21 are relevant. If there are reasonable grounds to believe that personal information has been accessed or acquired by an unauthorised person, section 22 requires notification to the Information Regulator and affected data subjects, subject to its provisions. Any transfer of personal information outside South Africa must be assessed against section 72 of POPIA.
 
-The impact may extend beyond a single transaction because lending records can contain a combination of personal, financial, and behavioural information.
-Business and Regulatory Exposure
-Failure to appropriately protect personal information could expose the organisation to:
-Regulatory scrutiny
-Legal consequences
-Reputational damage
-Loss of customer trust
-Operational disruption
-Because customer information is essential to lending operations, any significant compromise could affect both business performance and customer confidence.
+If the business later uses solely automated profiling to make decisions with legal consequences or similarly substantial effects on individuals, including creditworthiness decisions, section 71 and its applicable exceptions and safeguards must be considered. No such automated decision-making arrangement is assumed to exist at this stage.
 
-Security Implications
-
-The organisation requires measures that support:
-Protection of personal information throughout its lifecycle
-Appropriate control of access to customer information
-Accountability for information-processing activities
-Protection against unauthorised disclosure, alteration, or loss
-Continued availability of information required for lending operations
-These considerations provide a business justification for the security architecture and control-selection activities that will be developed in later project phases.
-
-Conclusion
-
-POPIA exposure arises primarily from the collection and processing of personal, financial, and credit-related information. Protecting this information is therefore both a regulatory consideration and a business requirement for Thusanang Microlending.
+This assessment establishes the initial privacy exposure and business justification for the cybersecurity project; it is not a legal opinion or a complete compliance assessment. Any customer-like information used for development, testing or evidence must be synthetic. No real customer personal information, genuine credentials or other confidential client information may be committed to the public GitHub repository.
